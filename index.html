@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover Västerås | The City on Lake Mälaren</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:#333;
+    background:#f7fafc;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,0.8);
+    backdrop-filter:blur(10px);
+    padding:15px 8%;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:flex-end;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#00b4d8;
+    color:white;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0096c7;
+}
+
+section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.8rem;
+    margin-bottom:20px;
+    color:#023047;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:#666;
+    max-width:800px;
+    margin:0 auto 60px;
+}
+
+.history{
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card h3{
+    margin-bottom:12px;
+    color:#023047;
+}
+
+.facts{
+    background:linear-gradient(135deg,#023047,#219ebc);
+    color:white;
+}
+
+.fact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.fact{
+    background:rgba(255,255,255,0.12);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.fact h3{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.activities{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.activity{
+    background:white;
+    border-left:6px solid #219ebc;
+    padding:25px;
+    border-radius:10px;
+}
+
+footer{
+    background:#02111b;
+    color:white;
+    padding:40px;
+    text-align:center;
+}
+
+.highlight{
+    color:#00b4d8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#history">History</a></li>
+<li><a href="#places">Places</a></li>
+<li><a href="#facts">Fun Facts</a></li>
+<li><a href="#activities">Things To Do</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Discover <span class="highlight">Västerås</span></h1>
+<p>
+A beautiful lakeside city where Viking history,
+culture, innovation, and nature come together.
+</p>
+<a href="#places" class="btn">Explore Now</a>
+</div>
+</section>
+
+<section id="history">
+<h2 class="section-title">History of Västerås</h2>
+
+<p class="history">
+Västerås is one of Sweden’s oldest cities with more than
+1,000 years of history. The city played an important role
+during the Swedish Reformation in 1527 and became a center
+for trade, religion, and education. Visitors can still
+experience its rich heritage through landmarks like
+Västerås Cathedral, Västerås Castle, and the ancient
+Anundshög burial site. Today, Västerås beautifully combines
+its historical roots with modern innovation and vibrant
+city life.
+</p>
+</section>
+
+<section id="places">
+<h2 class="section-title">Top Places to Visit</h2>
+<p class="section-subtitle">
+Explore the most iconic attractions in Västerås.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800" alt="">
+<div class="card-content">
+<h3>Västerås Cathedral</h3>
+<p>
+A magnificent medieval cathedral and one of the city's
+most famous landmarks. It contains the tomb of King Erik XIV.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800" alt="">
+<div class="card-content">
+<h3>Anundshög</h3>
+<p>
+Sweden’s largest ancient burial mound and one of the
+country's most important Viking-age historical sites.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="">
+<div class="card-content">
+<h3>Vallby Open-Air Museum</h3>
+<p>
+Experience traditional Swedish life through preserved
+buildings, farms, and cultural exhibitions.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="">
+<div class="card-content">
+<h3>Djäkneberget Park</h3>
+<p>
+Enjoy panoramic views of the city, beautiful walking paths,
+and historic stone inscriptions.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800" alt="">
+<div class="card-content">
+<h3>Kokpunkten</h3>
+<p>
+A unique action water park built inside a former steam
+power plant, perfect for families and adventure seekers.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="">
+<div class="card-content">
+<h3>Lake Mälaren</h3>
+<p>
+Relax by the waterfront, take a boat trip, or explore the
+beautiful islands surrounding Västerås.
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="facts" class="facts">
+<h2 class="section-title" style="color:white;">Fun Facts</h2>
+
+<div class="fact-grid">
+
+<div class="fact">
+<h3>1000+</h3>
+<p>Years of history make Västerås one of Sweden's oldest cities.</p>
+</div>
+
+<div class="fact">
+<h3>1527</h3>
+<p>The important Reformation Parliament was held here.</p>
+</div>
+
+<div class="fact">
+<h3>Vikings</h3>
+<p>Anundshög reveals fascinating traces of Viking-age life.</p>
+</div>
+
+<div class="fact">
+<h3>Mälaren</h3>
+<p>The city sits on the shore of Sweden's third-largest lake.</p>
+</div>
+
+</div>
+</section>
+
+<section id="activities">
+<h2 class="section-title">Things To Do</h2>
+
+<div class="activities">
+
+<div class="activity">
+<h3>🚲 Cycle Around the City</h3>
+<p>Enjoy Västerås' extensive cycling paths and scenic routes.</p>
+</div>
+
+<div class="activity">
+<h3>🚤 Boat Tours</h3>
+<p>Explore Lake Mälaren and nearby islands by boat.</p>
+</div>
+
+<div class="activity">
+<h3>🏛 Visit Museums</h3>
+<p>Learn about local culture and history through interactive exhibitions.</p>
+</div>
+
+<div class="activity">
+<h3>🌲 Nature Adventures</h3>
+<p>Hike, picnic, and enjoy outdoor activities around parks and reserves.</p>
+</div>
+
+<div class="activity">
+<h3>💦 Waterpark Fun</h3>
+<p>Spend an exciting day at Kokpunkten Adventure Waterpark.</p>
+</div>
+
+<div class="activity">
+<h3>📸 Photography Walks</h3>
+<p>Capture beautiful views of the cathedral, harbor, and lakefront.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<h3>Discover Västerås</h3>
+<p>The City on Lake Mälaren</p>
+<p style="margin-top:15px;">
+© 2026 Tourism Guide | Designed with ❤️
+</p>
+</footer>
+
+</body>
+</html>
